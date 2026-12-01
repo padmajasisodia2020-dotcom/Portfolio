@@ -23,7 +23,6 @@
                 opacity: Math.random() * 0.15 + 0.05
             });
         }
-
         function animateDots() {
             ctx.clearRect(0, 0, width, height);
 
