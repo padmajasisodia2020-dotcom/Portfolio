@@ -104,5 +104,4 @@
                 section.style.transform = 'translateY(0)';
             });
         }, 200);
-
         console.log('✨ Elegant Portfolio Loaded');
